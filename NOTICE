@@ -1,0 +1,9 @@
+This package runs ZIPA and ships its list of tokens (src/nca_zipa/tokens.txt).
+
+ZIPA: A family of efficient models for multilingual phone recognition.
+Jian Zhu, Farhan Samir, Eleanor Chodroff, David R. Mortensen. ACL 2025.
+https://github.com/lingjzhu/zipa (code under the MIT licence)
+
+The model files are not in this repository. They are fetched from the authors' Hugging Face repositories
+(anyspeech/zipa-small-crctc-500k and anyspeech/zipa-large-crctc-500k), are licensed CC BY 4.0, and are used
+unchanged: the half-precision ONNX files as published.
