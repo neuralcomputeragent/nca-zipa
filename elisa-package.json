@@ -5,7 +5,7 @@
   "summary": "Speech written down in the International Phonetic Alphabet by the ZIPA phone recogniser.",
   "code": {
     "git": "https://github.com/neuralcomputeragent/nca-zipa",
-    "license": null
+    "license": "0BSD"
   },
   "requires": {
     "core": ">=0.1.0",

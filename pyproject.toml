@@ -5,6 +5,8 @@ build-backend = "hatchling.build"
 [project]
 name = "nca-zipa"
 version = "0.1.0"
+license = "0BSD"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = ["nca>=0.1.0", "numpy>=1.24", "onnxruntime>=1.17"]
 description = "Speech written down in the phonetic alphabet by ZIPA, a phone recogniser fitted on many languages"
